@@ -52,7 +52,7 @@ Under **Clients → Create client**, create an OpenID Connect client with client
 | Valid redirect URIs | The application's actual return URL(s) |
 | Web origins | The application's actual origin(s) |
 
-The exported playground permits `http://app.localhost:3000/*` and the origin `http://app.localhost:3000`. Adapt these to your installation; a production application should register the exact return URL it uses when possible.
+The exported playground permits `http://app.localhost:3000/`. Adapt these to your installation; a production application should register the exact return URL it uses when possible.
 
 Turning off direct access grants prevents a username/password token request from bypassing the browser and broker flows described below. Keep other grant types disabled unless separately configured for the same admission policy.
 
