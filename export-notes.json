@@ -1,0 +1,63 @@
+{
+  "source": "Admin Console partial export from demo-realm",
+  "keycloakVersion": "26.8.2",
+  "sourceSha256": "f71b338bfb21e9f18582a63b6a9063d7870845395fc0e8c4d703969cc1eeb9d5",
+  "clients": [
+    "onyxia",
+    "onyxia-api"
+  ],
+  "scopeNames": [
+    "acr",
+    "basic",
+    "email",
+    "onyxia-access",
+    "profile",
+    "roles",
+    "web-origins"
+  ],
+  "flows": [
+    "Account verification options",
+    "Browser - Conditional 2FA",
+    "Direct Grant - Conditional OTP",
+    "First broker login - Conditional 2FA",
+    "Handle Existing Account",
+    "Reset - Conditional OTP",
+    "User creation or linking",
+    "Verify Existing Account by Re-authentication",
+    "browser",
+    "clients",
+    "direct grant",
+    "docker auth",
+    "first broker login",
+    "forms",
+    "onyxia-browser-github-role",
+    "onyxia-existing-session",
+    "onyxia-github-post-login",
+    "onyxia-post-login-only",
+    "onyxia-post-reject-missing-role",
+    "onyxia-session-reject-missing-role",
+    "registration",
+    "registration form",
+    "reset credentials"
+  ],
+  "removed": [
+    "all other clients and their roles",
+    "users and service-account users",
+    "groups and user grants",
+    "keys and components",
+    "custom themes",
+    "unused optional scopes",
+    "disabled flow branches",
+    "unrelated extension flows",
+    "SMTP, events and unrelated realm settings"
+  ],
+  "secretHandling": "Upstream client ID and secret replaced with environment placeholders; API client secret omitted.",
+  "portableChanges": [
+    "realm renamed to onyxia-playground",
+    "remember-me-authenticator replaced with allow-access-authenticator",
+    "onyxia-api made bearer-only with interactive grants disabled",
+    "English apostrophe changed to do not",
+    "registration/reset disabled for the isolated reproduction"
+  ],
+  "liveRealmModified": false
+}

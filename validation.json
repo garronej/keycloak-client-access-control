@@ -1,0 +1,23 @@
+{
+  "keycloakVersion": "26.8.2",
+  "environment": "Disposable stock local Keycloak container; no live realm changes",
+  "portableImport": "passed",
+  "checks": [
+    "Existing realm SSO session without onyxia.user: prompt=none returns login_required and no code",
+    "Interactive SSO denial renders en translation",
+    "Interactive SSO denial renders fr translation",
+    "Same SSO session with onyxia.user: authorization code and PKCE token exchange succeed",
+    "Issued access token contains onyxia-api audience and resource_access.onyxia.roles includes user",
+    "Removing the role blocks the next authorization request using the existing SSO session",
+    "A separate client using the realm browser flow still receives a code without onyxia.user",
+    "Imported client browser-flow UUID resolves correctly; realm default remains browser"
+  ],
+  "notRetestedInContainer": [
+    "Real upstream GitHub round-trip: requires replacing the credential placeholders"
+  ],
+  "livePlaygroundEvidence": [
+    "Roleless interactive/cookie login and explicit silent SSO denial observed earlier",
+    "After adding the required Allow Access step, GitHub login with onyxia.user and the authenticated todo API succeeded"
+  ],
+  "portableFileSha256": "b7e435fd39f3e5bd4ab022f83631623eb218ca41fc946b21a836527f12eed5bb"
+}
