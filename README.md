@@ -80,7 +80,7 @@ Its relevant exported configuration is:
 }
 ```
 
-The API must validate access tokens and expect the `onyxia-api` audience. The frontend client ID is `onyxia`. For the TanStack Router playground, these settings are:
+The API must validate access tokens and expect the `onyxia-api` audience. The frontend client ID is `onyxia`. For [the TanStack Router playground](https://www-preview.oidc-spa.dev/examples/tanstack-router), these settings are:
 
 ```dotenv
 VITE_KEYCLOAK_CLIENT_ID=onyxia
